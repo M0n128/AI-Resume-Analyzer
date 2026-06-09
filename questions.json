@@ -1,0 +1,122 @@
+{
+  "python": [
+    "What is the difference between a list and a tuple in Python?",
+    "Explain Python's GIL (Global Interpreter Lock) and its implications.",
+    "What are decorators in Python? Give a practical example.",
+    "How does Python manage memory? Explain garbage collection.",
+    "What is the difference between `deepcopy` and `shallowcopy`?",
+    "Explain generators and the `yield` keyword in Python.",
+    "What are Python's dunder (magic) methods? Give 3 examples.",
+    "How does Python's `with` statement work? What is a context manager?",
+    "Explain list comprehension vs generator expressions — when to use each.",
+    "What is the difference between `@staticmethod` and `@classmethod`?"
+  ],
+  "java": [
+    "What is the difference between JDK, JRE, and JVM?",
+    "Explain Java's four pillars of OOP with examples.",
+    "What is the difference between `HashMap` and `ConcurrentHashMap`?",
+    "How does Java's garbage collection work? What are the GC algorithms?",
+    "What are functional interfaces and lambdas in Java 8+?",
+    "Explain the Java `Stream` API and its terminal/intermediate operations.",
+    "What is the difference between `synchronized` and `volatile`?",
+    "What are checked vs unchecked exceptions in Java?",
+    "Explain the Java Collections Framework hierarchy.",
+    "What is Spring Boot and why is it used over plain Spring?"
+  ],
+  "sql": [
+    "What is the difference between `INNER JOIN`, `LEFT JOIN`, and `FULL OUTER JOIN`?",
+    "Explain database normalization — 1NF, 2NF, 3NF.",
+    "What are indexes and how do they improve query performance?",
+    "What is the difference between `DELETE`, `TRUNCATE`, and `DROP`?",
+    "Explain window functions like `ROW_NUMBER()`, `RANK()`, `LEAD()`, `LAG()`.",
+    "How do you optimize a slow SQL query? What steps do you take?",
+    "What are stored procedures? When would you use one?",
+    "Explain ACID properties in database transactions.",
+    "What is the difference between a clustered and non-clustered index?",
+    "How do you find duplicate records in a SQL table?"
+  ],
+  "javascript": [
+    "What is the difference between `==` and `===` in JavaScript?",
+    "Explain the JavaScript event loop and how it handles async operations.",
+    "What are closures in JavaScript? Give a real-world use case.",
+    "What is the difference between `var`, `let`, and `const`?",
+    "Explain Promises and `async/await` — how do they differ from callbacks?",
+    "What is prototypal inheritance in JavaScript?",
+    "What are higher-order functions? Give examples like `map`, `filter`, `reduce`.",
+    "What is the difference between `null` and `undefined`?",
+    "Explain the concept of hoisting in JavaScript.",
+    "What are JavaScript modules (ESM)? How do `import` and `export` work?"
+  ],
+  "react": [
+    "What is the difference between a controlled and uncontrolled component?",
+    "Explain the React component lifecycle (class and functional hooks).",
+    "When would you use `useEffect` vs `useMemo` vs `useCallback`?",
+    "What is the Virtual DOM and how does React's reconciliation work?",
+    "Explain React Context API vs Redux — when would you choose each?",
+    "What are React keys and why are they important in lists?",
+    "How do you optimize React performance? List at least 5 techniques.",
+    "Explain the difference between `useState` and `useReducer`.",
+    "What is code splitting in React and how do you implement it?",
+    "How does React handle forms — both controlled and uncontrolled approaches?"
+  ],
+  "aws": [
+    "What is the difference between EC2, ECS, and Lambda?",
+    "Explain S3 storage classes and when to use each.",
+    "What is the difference between SQS and SNS? When would you use both together?",
+    "How does AWS IAM work? What are policies, roles, and users?",
+    "Explain VPC, subnets, security groups, and NACLs.",
+    "What is the difference between horizontal and vertical scaling in AWS?",
+    "Explain AWS CloudFormation vs Terraform for infrastructure as code.",
+    "What is AWS RDS vs DynamoDB — how do you choose between them?",
+    "What is AWS CloudFront and how does CDN caching work?",
+    "How do you monitor AWS services? What tools and best practices do you use?"
+  ],
+  "docker": [
+    "What is the difference between a Docker image and a Docker container?",
+    "Explain the Dockerfile `CMD` vs `ENTRYPOINT` instructions.",
+    "What is Docker Compose and when would you use it?",
+    "How do Docker volumes work? What is the difference between bind mounts and named volumes?",
+    "Explain Docker networking modes: bridge, host, overlay.",
+    "What are multi-stage Docker builds and why are they useful?",
+    "How do you reduce Docker image size? List best practices.",
+    "What is the difference between Docker and Kubernetes?",
+    "How do you handle secrets in Docker containers securely?",
+    "Explain Docker layer caching and how to optimize build times."
+  ],
+  "machine_learning": [
+    "What is the bias-variance tradeoff in machine learning?",
+    "Explain the difference between supervised, unsupervised, and reinforcement learning.",
+    "What is overfitting? How do you prevent it?",
+    "What is cross-validation and why is it important?",
+    "Explain gradient descent — what are batch, mini-batch, and stochastic variants?",
+    "What is the difference between L1 and L2 regularization?",
+    "Explain precision, recall, F1 score, and AUC-ROC — when to use each.",
+    "What is feature engineering? Give examples of useful transformations.",
+    "What is the curse of dimensionality?",
+    "Explain how Random Forest works vs a single Decision Tree."
+  ],
+  "cyber_security": [
+    "What is the difference between symmetric and asymmetric encryption?",
+    "Explain the OWASP Top 10 vulnerabilities.",
+    "What is SQL injection and how do you prevent it?",
+    "Explain the difference between IDS and IPS.",
+    "What is a man-in-the-middle attack? How do you defend against it?",
+    "What is XSS (Cross-Site Scripting) and how do you mitigate it?",
+    "Explain zero-day vulnerabilities and how organizations respond.",
+    "What is the CIA triad in information security?",
+    "How does TLS/SSL work? Explain the handshake process.",
+    "What is penetration testing methodology? Explain the phases."
+  ],
+  "cloud_computing": [
+    "What is the difference between IaaS, PaaS, and SaaS?",
+    "Explain horizontal vs vertical scaling — pros and cons of each.",
+    "What is containerization and how does it differ from virtualization?",
+    "What is a microservices architecture? How does it compare to monolithic?",
+    "Explain the concept of serverless computing and its use cases.",
+    "What is a CDN (Content Delivery Network) and how does it work?",
+    "What are the 12-factor app principles for cloud-native applications?",
+    "Explain multi-cloud vs hybrid cloud strategies.",
+    "What is disaster recovery in cloud? Explain RTO and RPO.",
+    "How do you handle stateless vs stateful applications in the cloud?"
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "AI Engineer": {
+    "description": "Become a production-ready AI Engineer building intelligent systems at scale.",
+    "duration": "12-18 months",
+    "steps": [
+      {
+        "phase": "Phase 1 — Foundations",
+        "duration": "2 months",
+        "color": "#4F46E5",
+        "items": ["Master Python (NumPy, Pandas, Matplotlib)", "Linear Algebra & Statistics fundamentals", "Git version control & command line", "SQL for data querying"]
+      },
+      {
+        "phase": "Phase 2 — Machine Learning",
+        "duration": "3 months",
+        "color": "#7C3AED",
+        "items": ["Scikit-learn: regression, classification, clustering", "Feature engineering & model evaluation", "Cross-validation, bias-variance tradeoff", "Build 3 end-to-end ML projects"]
+      },
+      {
+        "phase": "Phase 3 — Deep Learning",
+        "duration": "3 months",
+        "color": "#2563EB",
+        "items": ["Neural networks from scratch", "TensorFlow / PyTorch mastery", "CNNs for Computer Vision", "RNNs, LSTMs, Transformers & NLP"]
+      },
+      {
+        "phase": "Phase 4 — MLOps & Deployment",
+        "duration": "2 months",
+        "color": "#059669",
+        "items": ["Docker & Kubernetes for ML", "MLflow, DVC for experiment tracking", "Deploy models with FastAPI / Flask", "CI/CD pipelines for ML"]
+      },
+      {
+        "phase": "Phase 5 — Cloud & Scale",
+        "duration": "2 months",
+        "color": "#D97706",
+        "items": ["AWS SageMaker / GCP Vertex AI", "Data pipelines with Apache Spark", "Model monitoring & drift detection", "LLMs: fine-tuning and prompt engineering"]
+      }
+    ]
+  },
+  "Data Scientist": {
+    "description": "Build expertise in data analysis, statistical modeling, and business insights.",
+    "duration": "10-14 months",
+    "steps": [
+      {
+        "phase": "Phase 1 — Data Fundamentals",
+        "duration": "2 months",
+        "color": "#4F46E5",
+        "items": ["Python: Pandas, NumPy, Matplotlib, Seaborn", "SQL for complex data querying", "Statistics: hypothesis testing, distributions", "Excel & Google Sheets mastery"]
+      },
+      {
+        "phase": "Phase 2 — Data Analysis",
+        "duration": "2 months",
+        "color": "#7C3AED",
+        "items": ["Exploratory Data Analysis (EDA)", "Data cleaning & preprocessing techniques", "Tableau / Power BI dashboards", "Storytelling with data"]
+      },
+      {
+        "phase": "Phase 3 — Machine Learning",
+        "duration": "3 months",
+        "color": "#2563EB",
+        "items": ["Supervised & unsupervised learning", "Scikit-learn pipelines", "Model selection & hyperparameter tuning", "A/B testing & experimentation"]
+      },
+      {
+        "phase": "Phase 4 — Specialization",
+        "duration": "3 months",
+        "color": "#059669",
+        "items": ["Time series analysis & forecasting", "NLP for text analytics", "Recommendation systems", "Deep learning with TensorFlow"]
+      }
+    ]
+  },
+  "Web Developer": {
+    "description": "Master the fundamentals and advanced skills for modern web development.",
+    "duration": "8-12 months",
+    "steps": [
+      {
+        "phase": "Phase 1 — HTML & CSS",
+        "duration": "1.5 months",
+        "color": "#4F46E5",
+        "items": ["HTML5 semantic elements & accessibility", "CSS3: Flexbox, Grid, animations", "Responsive design & mobile-first approach", "CSS frameworks: Tailwind CSS"]
+      },
+      {
+        "phase": "Phase 2 — JavaScript",
+        "duration": "2 months",
+        "color": "#7C3AED",
+        "items": ["JavaScript ES6+ fundamentals", "DOM manipulation & events", "Async JS: Promises, async/await, fetch API", "Git & GitHub workflow"]
+      },
+      {
+        "phase": "Phase 3 — Frontend Framework",
+        "duration": "2.5 months",
+        "color": "#2563EB",
+        "items": ["React.js: components, hooks, state", "React Router & Context API", "TypeScript basics", "Build 3 complete React projects"]
+      },
+      {
+        "phase": "Phase 4 — Backend Basics",
+        "duration": "2 months",
+        "color": "#059669",
+        "items": ["Node.js & Express.js", "REST API design principles", "SQL databases (PostgreSQL)", "Authentication with JWT"]
+      },
+      {
+        "phase": "Phase 5 — Deployment",
+        "duration": "2 months",
+        "color": "#D97706",
+        "items": ["Docker basics", "Deploy on Vercel / Netlify / AWS", "CI/CD with GitHub Actions", "Performance optimization & SEO"]
+      }
+    ]
+  },
+  "Full Stack Developer": {
+    "description": "Become proficient across the entire web development stack.",
+    "duration": "14-18 months",
+    "steps": [
+      {
+        "phase": "Phase 1 — Frontend Mastery",
+        "duration": "3 months",
+        "color": "#4F46E5",
+        "items": ["HTML5, CSS3, JavaScript ES6+", "React.js with TypeScript", "State management: Redux, Zustand", "Testing: Jest, React Testing Library"]
+      },
+      {
+        "phase": "Phase 2 — Backend Development",
+        "duration": "3 months",
+        "color": "#7C3AED",
+        "items": ["Node.js + Express.js APIs", "RESTful & GraphQL API design", "Authentication: JWT, OAuth 2.0", "Database: PostgreSQL + MongoDB"]
+      },
+      {
+        "phase": "Phase 3 — DevOps & Cloud",
+        "duration": "3 months",
+        "color": "#2563EB",
+        "items": ["Docker & Docker Compose", "AWS: EC2, S3, RDS, Lambda", "CI/CD with GitHub Actions", "Monitoring & logging"]
+      },
+      {
+        "phase": "Phase 4 — Capstone Projects",
+        "duration": "3 months",
+        "color": "#059669",
+        "items": ["Build 2 full-stack SaaS apps", "Open source contributions", "System design principles", "Interview preparation & DSA"]
+      }
+    ]
+  },
+  "Cloud Engineer": {
+    "description": "Specialize in designing and managing scalable cloud infrastructure.",
+    "duration": "12-15 months",
+    "steps": [
+      {
+        "phase": "Phase 1 — Networking & Linux",
+        "duration": "2 months",
+        "color": "#4F46E5",
+        "items": ["TCP/IP, DNS, HTTP/HTTPS", "Linux CLI mastery", "Bash scripting", "Networking fundamentals & subnetting"]
+      },
+      {
+        "phase": "Phase 2 — Cloud Fundamentals",
+        "duration": "3 months",
+        "color": "#7C3AED",
+        "items": ["AWS Core: EC2, S3, VPC, IAM, RDS", "AWS Solutions Architect Associate cert", "Azure Fundamentals (AZ-900)", "Cloud security best practices"]
+      },
+      {
+        "phase": "Phase 3 — Infrastructure as Code",
+        "duration": "2 months",
+        "color": "#2563EB",
+        "items": ["Terraform for IaC", "AWS CloudFormation", "Ansible for configuration management", "GitOps workflows"]
+      },
+      {
+        "phase": "Phase 4 — Containers & Orchestration",
+        "duration": "3 months",
+        "color": "#059669",
+        "items": ["Docker & container fundamentals", "Kubernetes (CKA certification path)", "Helm charts & service meshes", "CI/CD with Jenkins / GitHub Actions"]
+      },
+      {
+        "phase": "Phase 5 — Advanced Cloud",
+        "duration": "2 months",
+        "color": "#D97706",
+        "items": ["Serverless: AWS Lambda, API Gateway", "Multi-cloud strategies", "Cost optimization & FinOps", "Site Reliability Engineering principles"]
+      }
+    ]
+  },
+  "Cyber Security Analyst": {
+    "description": "Develop the skills to protect organizations from evolving cyber threats.",
+    "duration": "12-16 months",
+    "steps": [
+      {
+        "phase": "Phase 1 — Foundations",
+        "duration": "2 months",
+        "color": "#4F46E5",
+        "items": ["Networking: TCP/IP, DNS, HTTP, firewalls", "Linux & Windows administration", "Cryptography basics", "CompTIA Security+ certification prep"]
+      },
+      {
+        "phase": "Phase 2 — Defensive Security",
+        "duration": "3 months",
+        "color": "#7C3AED",
+        "items": ["SIEM tools: Splunk, IBM QRadar", "Incident response & forensics", "Log analysis & monitoring", "Vulnerability management"]
+      },
+      {
+        "phase": "Phase 3 — Offensive Security",
+        "duration": "3 months",
+        "color": "#2563EB",
+        "items": ["Ethical hacking methodology", "Kali Linux & tools: Metasploit, Nmap, Burp Suite", "Web application security (OWASP)", "Network penetration testing"]
+      },
+      {
+        "phase": "Phase 4 — Advanced & Certifications",
+        "duration": "4 months",
+        "color": "#059669",
+        "items": ["CEH or OSCP certification", "Cloud security (AWS Security Specialty)", "Red team / Blue team exercises", "Security automation with Python"]
+      }
+    ]
+  }
+}

@@ -1,0 +1,152 @@
+[
+  {
+    "title": "AI Engineer",
+    "skills": ["python", "machine learning", "deep learning", "tensorflow", "pytorch", "nlp", "computer vision", "docker", "kubernetes", "aws", "git", "sql", "pandas", "numpy", "scikit-learn"],
+    "description": "Design and build AI systems and models for real-world applications."
+  },
+  {
+    "title": "Data Scientist",
+    "skills": ["python", "statistics", "machine learning", "sql", "pandas", "numpy", "scikit-learn", "data visualization", "tableau", "r", "jupyter", "matplotlib", "seaborn", "hypothesis testing"],
+    "description": "Analyze complex datasets to extract insights and build predictive models."
+  },
+  {
+    "title": "Data Analyst",
+    "skills": ["sql", "excel", "python", "tableau", "power bi", "data visualization", "statistics", "pandas", "reporting", "business intelligence", "data cleaning", "google analytics"],
+    "description": "Interpret data to help organizations make data-driven decisions."
+  },
+  {
+    "title": "Machine Learning Engineer",
+    "skills": ["python", "machine learning", "tensorflow", "pytorch", "scikit-learn", "mlops", "docker", "aws", "feature engineering", "model deployment", "pandas", "numpy", "git", "linux"],
+    "description": "Build and deploy scalable machine learning systems in production."
+  },
+  {
+    "title": "Deep Learning Engineer",
+    "skills": ["python", "deep learning", "tensorflow", "pytorch", "neural networks", "computer vision", "nlp", "cuda", "gpu computing", "keras", "transformers", "huggingface", "docker"],
+    "description": "Develop advanced deep learning architectures and neural networks."
+  },
+  {
+    "title": "Web Developer",
+    "skills": ["html", "css", "javascript", "responsive design", "git", "rest api", "web performance", "seo", "bootstrap", "jquery", "figma", "accessibility"],
+    "description": "Build and maintain websites and web applications."
+  },
+  {
+    "title": "Frontend Developer",
+    "skills": ["html", "css", "javascript", "react", "vue", "typescript", "redux", "webpack", "sass", "tailwind", "responsive design", "git", "figma", "rest api", "testing"],
+    "description": "Create user interfaces and interactive web experiences."
+  },
+  {
+    "title": "Backend Developer",
+    "skills": ["node.js", "python", "java", "rest api", "sql", "mongodb", "redis", "docker", "aws", "microservices", "authentication", "git", "linux", "postgresql"],
+    "description": "Build server-side logic, APIs, and database integrations."
+  },
+  {
+    "title": "Full Stack Developer",
+    "skills": ["html", "css", "javascript", "react", "node.js", "sql", "mongodb", "git", "docker", "rest api", "typescript", "aws", "redux", "postgresql", "linux"],
+    "description": "Develop both client-side and server-side of web applications."
+  },
+  {
+    "title": "Java Developer",
+    "skills": ["java", "spring boot", "hibernate", "sql", "maven", "microservices", "rest api", "docker", "git", "junit", "kafka", "aws", "linux", "design patterns"],
+    "description": "Build enterprise applications using Java and related technologies."
+  },
+  {
+    "title": "Python Developer",
+    "skills": ["python", "django", "flask", "rest api", "sql", "postgresql", "docker", "git", "celery", "redis", "aws", "linux", "testing", "pandas"],
+    "description": "Develop applications and scripts using Python ecosystem."
+  },
+  {
+    "title": "Android Developer",
+    "skills": ["android", "kotlin", "java", "xml", "android studio", "firebase", "rest api", "git", "sqlite", "material design", "mvvm", "coroutines", "jetpack compose"],
+    "description": "Build native Android mobile applications."
+  },
+  {
+    "title": "Flutter Developer",
+    "skills": ["flutter", "dart", "firebase", "rest api", "git", "state management", "ui design", "android", "ios", "bloc", "provider", "mobile development"],
+    "description": "Create cross-platform mobile apps using Flutter framework."
+  },
+  {
+    "title": "Cyber Security Analyst",
+    "skills": ["network security", "penetration testing", "siem", "firewalls", "linux", "python", "vulnerability assessment", "incident response", "ethical hacking", "wireshark", "nmap", "iso 27001"],
+    "description": "Protect organizations from cyber threats and vulnerabilities."
+  },
+  {
+    "title": "Penetration Tester",
+    "skills": ["ethical hacking", "kali linux", "penetration testing", "metasploit", "nmap", "wireshark", "python", "network security", "web security", "owasp", "burp suite", "social engineering"],
+    "description": "Conduct authorized attacks to find security vulnerabilities."
+  },
+  {
+    "title": "Cloud Engineer",
+    "skills": ["aws", "azure", "gcp", "docker", "kubernetes", "terraform", "linux", "networking", "ci/cd", "python", "infrastructure as code", "monitoring", "security", "devops"],
+    "description": "Design and manage cloud infrastructure and services."
+  },
+  {
+    "title": "DevOps Engineer",
+    "skills": ["docker", "kubernetes", "ci/cd", "jenkins", "aws", "terraform", "ansible", "linux", "git", "python", "monitoring", "prometheus", "grafana", "scripting"],
+    "description": "Bridge development and operations to streamline software delivery."
+  },
+  {
+    "title": "Site Reliability Engineer",
+    "skills": ["linux", "python", "kubernetes", "monitoring", "aws", "incident management", "slo", "docker", "terraform", "prometheus", "grafana", "networking", "automation", "ci/cd"],
+    "description": "Ensure reliability, scalability, and performance of production systems."
+  },
+  {
+    "title": "Database Administrator",
+    "skills": ["sql", "mysql", "postgresql", "oracle", "database design", "backup recovery", "performance tuning", "mongodb", "replication", "linux", "indexing", "stored procedures"],
+    "description": "Manage and optimize database systems for performance and reliability."
+  },
+  {
+    "title": "Software Tester",
+    "skills": ["manual testing", "test cases", "bug reporting", "selenium", "jira", "sql", "api testing", "agile", "regression testing", "test planning", "postman", "git"],
+    "description": "Ensure software quality through systematic testing methodologies."
+  },
+  {
+    "title": "QA Engineer",
+    "skills": ["automation testing", "selenium", "python", "java", "rest api testing", "postman", "jira", "ci/cd", "sql", "agile", "performance testing", "git", "junit"],
+    "description": "Build and maintain automated test frameworks for quality assurance."
+  },
+  {
+    "title": "UI UX Designer",
+    "skills": ["figma", "sketch", "user research", "wireframing", "prototyping", "design systems", "typography", "accessibility", "adobe xd", "usability testing", "html", "css"],
+    "description": "Design intuitive user experiences and beautiful interfaces."
+  },
+  {
+    "title": "Business Analyst",
+    "skills": ["requirements gathering", "sql", "excel", "tableau", "business process", "agile", "jira", "stakeholder management", "documentation", "data analysis", "ux", "presentations"],
+    "description": "Analyze business needs and translate them into technical requirements."
+  },
+  {
+    "title": "Blockchain Developer",
+    "skills": ["solidity", "ethereum", "web3.js", "smart contracts", "javascript", "cryptography", "defi", "nft", "truffle", "hardhat", "ipfs", "react", "node.js"],
+    "description": "Build decentralized applications and smart contracts on blockchain."
+  },
+  {
+    "title": "Game Developer",
+    "skills": ["unity", "c#", "unreal engine", "c++", "game design", "3d modeling", "physics", "shaders", "git", "multiplayer", "ai programming", "mobile gaming"],
+    "description": "Design and develop interactive games for various platforms."
+  },
+  {
+    "title": "AR VR Developer",
+    "skills": ["unity", "unreal engine", "c#", "c++", "arkit", "arcore", "3d modeling", "spatial computing", "openxr", "webxr", "blender", "shader programming"],
+    "description": "Create immersive augmented and virtual reality experiences."
+  },
+  {
+    "title": "IoT Engineer",
+    "skills": ["embedded c", "python", "mqtt", "arduino", "raspberry pi", "linux", "networking", "aws iot", "sensors", "protocols", "firmware", "rest api", "microcontrollers"],
+    "description": "Design and build connected smart device systems and IoT solutions."
+  },
+  {
+    "title": "Embedded Engineer",
+    "skills": ["c", "c++", "embedded systems", "rtos", "microcontrollers", "arm", "linux", "firmware", "debugging", "protocols", "hardware interfaces", "assembly"],
+    "description": "Develop low-level software for embedded hardware systems."
+  },
+  {
+    "title": "Network Engineer",
+    "skills": ["networking", "cisco", "routing", "switching", "firewalls", "linux", "tcp/ip", "vpn", "network security", "troubleshooting", "voip", "load balancing", "monitoring"],
+    "description": "Design and maintain network infrastructure for organizations."
+  },
+  {
+    "title": "Product Manager",
+    "skills": ["product strategy", "roadmap", "agile", "user research", "stakeholder management", "data analysis", "jira", "sql", "presentations", "a/b testing", "ux", "business analysis"],
+    "description": "Lead product vision, strategy, and cross-functional execution."
+  }
+]

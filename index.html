@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Resume Analyzer & Career Recommendation System</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- PDF.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <!-- Chart.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.0/chart.umd.min.js"></script>
+</head>
+<body>
+
+<!-- Loader -->
+<div class="loader-overlay" id="loader">
+  <div class="loader-ring"></div>
+  <div class="loader-text">Analyzing your resume…</div>
+</div>
+
+<!-- Toast -->
+<div class="toast" id="toast">✅ Report downloaded!</div>
+
+<!-- ===== HEADER ===== -->
+<header>
+  <a class="logo" href="#">
+    <div class="logo-icon">🤖</div>
+    <div class="logo-text">
+      ResumeAI
+      <span>AI-Powered Career Intelligence</span>
+    </div>
+  </a>
+  <div class="header-actions">
+    <div class="theme-label">
+      <span>🌙</span>
+      <div class="theme-toggle" id="themeToggle" title="Toggle theme"></div>
+      <span>☀️</span>
+    </div>
+  </div>
+</header>
+
+<!-- ===== MAIN ===== -->
+<main>
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="hero-badge">✨ AI-Powered Resume Intelligence</div>
+    <h1>Analyze, Match & Accelerate<br>Your Career Journey</h1>
+    <p>Upload your PDF resume and get instant ATS scoring, job matching, skill gap analysis, and a personalized career roadmap.</p>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <div class="hero-stat-num">30+</div>
+        <div class="hero-stat-label">Job Roles</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">100+</div>
+        <div class="hero-stat-label">Interview Questions</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">6</div>
+        <div class="hero-stat-label">Career Roadmaps</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">100%</div>
+        <div class="hero-stat-label">Local & Private</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+
+    <!-- ===== UPLOAD ===== -->
+    <div class="upload-section">
+      <div class="section-title">
+        <div class="icon">📄</div>
+        Upload Your Resume
+      </div>
+
+      <div class="upload-zone" id="uploadZone">
+        <span class="upload-icon">📂</span>
+        <div class="upload-title">Drop your PDF resume here</div>
+        <div class="upload-subtitle">or click to browse your files</div>
+        <button class="upload-btn" onclick="document.getElementById('fileInput').click()">
+          📎 Choose PDF File
+        </button>
+        <div class="upload-hint">Supports PDF files up to 10MB · All processing is local · Your data stays private</div>
+
+        <div class="progress-bar-wrap" id="progressWrap">
+          <div class="progress-label">
+            <span id="progressText">Extracting text…</span>
+            <span id="progressPct">0%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+        </div>
+
+        <div class="file-badge" id="fileBadge">
+          <span class="file-badge-icon">📄</span>
+          <div>
+            <div class="file-badge-name" id="fileName">resume.pdf</div>
+            <div class="file-badge-size" id="fileSize">–</div>
+          </div>
+        </div>
+      </div>
+      <input type="file" id="fileInput" accept=".pdf" style="display:none" />
+    </div>
+
+    <!-- ===== RESULTS ===== -->
+    <div id="results-container">
+
+      <!-- ATS Score -->
+      <div class="ats-grid" id="atsSection">
+        <div class="ats-main-card">
+          <div class="section-title" style="justify-content:center;margin-bottom:1.2rem;">
+            <div class="icon">🎯</div> ATS Score
+          </div>
+          <div class="ats-score-ring">
+            <svg viewBox="0 0 136 136">
+              <circle class="ring-bg" cx="68" cy="68" r="65"/>
+              <circle class="ring-fill" id="ringFill" cx="68" cy="68" r="65"/>
+            </svg>
+            <div class="ats-score-text">
+              <div class="ats-score-num" id="atsScoreNum">0</div>
+              <div class="ats-score-label">out of 100</div>
+            </div>
+          </div>
+          <div class="ats-grade-badge" id="atsGrade">—</div>
+          <p style="font-size:0.82rem;color:var(--text-secondary);margin-top:0.5rem;" id="atsMessage">Upload your resume to see your ATS score.</p>
+        </div>
+
+        <div class="ats-breakdown-card">
+          <div class="section-title" style="margin-bottom:1.2rem;">
+            <div class="icon">📊</div> Score Breakdown
+          </div>
+          <div class="breakdown-item">
+            <div class="breakdown-label"><span>Contact Information</span><span id="bd-contact">0/20</span></div>
+            <div class="breakdown-track"><div class="breakdown-fill fill-blue" id="bdf-contact"></div></div>
+          </div>
+          <div class="breakdown-item">
+            <div class="breakdown-label"><span>Skills & Keywords</span><span id="bd-skills">0/30</span></div>
+            <div class="breakdown-track"><div class="breakdown-fill fill-purple" id="bdf-skills"></div></div>
+          </div>
+          <div class="breakdown-item">
+            <div class="breakdown-label"><span>Experience & Projects</span><span id="bd-exp">0/25</span></div>
+            <div class="breakdown-track"><div class="breakdown-fill fill-cyan" id="bdf-exp"></div></div>
+          </div>
+          <div class="breakdown-item">
+            <div class="breakdown-label"><span>Education</span><span id="bd-edu">0/15</span></div>
+            <div class="breakdown-track"><div class="breakdown-fill fill-green" id="bdf-edu"></div></div>
+          </div>
+          <div class="breakdown-item">
+            <div class="breakdown-label"><span>Certifications</span><span id="bd-cert">0/10</span></div>
+            <div class="breakdown-track"><div class="breakdown-fill fill-yellow" id="bdf-cert"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Resume Overview -->
+      <div style="margin-bottom:2rem;">
+        <div class="section-title">
+          <div class="icon">👤</div> Resume Overview
+        </div>
+        <div class="overview-grid">
+          <div class="overview-item">
+            <div class="overview-item-label">👤 Name</div>
+            <div class="overview-item-value" id="ov-name">—</div>
+          </div>
+          <div class="overview-item">
+            <div class="overview-item-label">✉️ Email</div>
+            <div class="overview-item-value" id="ov-email">—</div>
+          </div>
+          <div class="overview-item">
+            <div class="overview-item-label">📞 Phone</div>
+            <div class="overview-item-value" id="ov-phone">—</div>
+          </div>
+          <div class="overview-item">
+            <div class="overview-item-label">🎓 Education</div>
+            <div class="overview-item-value" id="ov-edu">—</div>
+          </div>
+          <div class="overview-item">
+            <div class="overview-item-label">📁 Projects</div>
+            <div class="overview-item-value" id="ov-projects">—</div>
+          </div>
+          <div class="overview-item">
+            <div class="overview-item-label">🏅 Certifications</div>
+            <div class="overview-item-value" id="ov-certs">—</div>
+          </div>
+          <div class="overview-item full-width">
+            <div class="overview-item-label">⚡ Detected Skills</div>
+            <div class="skills-pills" id="ov-skills"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Job Matches -->
+      <div style="margin-bottom:2rem;">
+        <div class="section-title">
+          <div class="icon">💼</div> Top Job Matches
+        </div>
+        <div class="jobs-grid" id="jobsGrid"></div>
+      </div>
+
+      <!-- Skill Chart -->
+      <div class="chart-section">
+        <div class="section-title">
+          <div class="icon">📈</div> Skill Strength Analysis
+        </div>
+        <div class="chart-wrap">
+          <canvas id="skillChart"></canvas>
+        </div>
+      </div>
+
+      <!-- Missing Skills -->
+      <div class="missing-skills-section">
+        <div class="section-title">
+          <div class="icon">🔍</div> Missing Skills for Best Match
+        </div>
+        <div class="missing-skills-grid" id="missingSkillsGrid"></div>
+      </div>
+
+      <!-- Interview Questions -->
+      <div class="questions-section">
+        <div class="section-title">
+          <div class="icon">🎤</div> Interview Questions
+        </div>
+        <div class="questions-tabs" id="questionsTabs"></div>
+        <div class="questions-list" id="questionsList"></div>
+      </div>
+
+      <!-- Career Roadmap -->
+      <div class="roadmap-section">
+        <div class="section-title">
+          <div class="icon">🗺️</div> Career Roadmap
+        </div>
+        <div id="roadmapContainer"></div>
+      </div>
+
+      <!-- Download Report -->
+      <div class="download-section">
+        <div class="download-card">
+          <div class="download-info">
+            <h3>📥 Download Analysis Report</h3>
+            <p>Get a complete PDF-ready HTML report of your resume analysis, ATS score, job matches, and career roadmap.</p>
+          </div>
+          <button class="download-btn" id="downloadBtn">
+            ⬇️ Download Report
+          </button>
+        </div>
+      </div>
+
+    </div><!-- /results-container -->
+
+  </div><!-- /container -->
+</main>
+
+<!-- Footer -->
+<footer>
+  <p>Built with ❤️ by <span>ResumeAI</span> · All processing is done locally in your browser · <span>100% Private</span></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
